@@ -20,7 +20,7 @@ git clone https://github.com/synfinner/poopak
 docker-compose up
 ```
 
-Optionally, you may want to run Poopak as daemon, this can be done via: 
+Optionally, you may want to run Poopak as daemon. This can be done via: 
 
 ```
 docker-compose up -d
