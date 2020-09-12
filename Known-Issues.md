@@ -2,6 +2,7 @@ This page serves as a list of known issues that we are currently aware of. Issue
 
 ## Current Known Issues
 
+* Search functionality is only limited to body content (would like titles to be included)
 * Report function outputs sites that are not .onion
 * Non-onion sites are being thrown into the Hidden Service Directory
 
