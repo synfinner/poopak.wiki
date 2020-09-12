@@ -2,7 +2,7 @@ This page serves as a list of known issues that we are currently aware of. Issue
 
 ## Current Known Issues
 
-
+* Report function outputs sites that are not .onion
 * Non-onion sites are being thrown into the Hidden Service Directory
 
 
